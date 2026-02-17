@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Surpresinha 💕</title>
+</head>
+<body>
+
+  <h2>Oi benzinhooo, sabia que eu te amo muitão???</h2>
+
+  <p>Você me ama também? (sim / nao / surpresa)</p>
+
+  <input type="text" id="resposta" placeholder="Digite aqui">
+  <br><br>
+  <button onclick="responder()">Responder</button>
+
+  <p id="resultado"></p>
+
+  <script>
+    function responder() {
+      let resposta = document.getElementById("resposta").value.toLowerCase();
+      let resultado = document.getElementById("resultado");
+
+      if (resposta === "sim") {
+        resultado.innerText = "EBAAAAAAAAAAAAAA 💖";
+      } 
+      else if (resposta === "nao") {
+        resultado.innerText = "você me odeia 😔";
+      } 
+      else if (resposta === "surpresa") {
+        resultado.innerText = "você ganhou um prêmio... 😈";
+
+        setTimeout(() => {
+          resultado.innerText = "uma noite cheia de sapecagens e afeto ❤️";
+        }, 5000);
+      } 
+      else {
+        resultado.innerText = "responde direito pô 😅";
+      }
+    }
+  </script>
+
+</body>
+</html>
+
